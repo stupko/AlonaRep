@@ -1,0 +1,47 @@
+body {
+    background-color: #f5f0ff;
+    font-family: Arial, sans-serif;
+    color: #333333;
+}
+
+h1 {
+    color: #6a3dad;
+    text-align: center;
+}
+
+p {
+    font-size: 16px;
+}
+.main-title {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.profile-photo {
+    width: 250px;
+    border-radius: 50%;
+    border: 3px solid #6a3dad;
+}
+
+.section-title {
+    color: #8a5cc2;
+    margin-top: 25px;
+}
+.intro-text {
+    line-height: 1.6;
+    margin-bottom: 15px;
+    text-align: center;
+}
+.skills-list {
+    line-height: 2;
+    padding-left: 40px;
+    color: #555555;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    margin: 5px;
+}
